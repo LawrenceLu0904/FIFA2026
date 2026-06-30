@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Project artifacts
+# Raw data is downloaded on demand and can be large; keep it out of git.
+data/raw/*.csv
+models/*.joblib
+outputs/*.csv
+outputs/*.png
+
+# Keep the directories themselves
+!data/raw/.gitkeep
+!models/.gitkeep
+!outputs/.gitkeep
+
+# Keep the example chart referenced by the README
+!outputs/championship_odds.png
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
